@@ -46,14 +46,14 @@ function Dashboard() {
 
   const stats = [
     { label: 'My Teams', value: 2, note: 'Teams joined', icon: Users, tile: 'bg-blue-50 text-blue-600' },
-    { label: 'Active Projects', value: 3, note: 'Projects in progress', icon: FolderKanban, tile: 'bg-violet-50 text-violet-600' },
+    { label: 'Active Projects', value: 3, note: 'Projects in progress', icon: FolderKanban, tile: 'bg-violet-50 text-blue-600' },
     { label: 'Pending Tasks', value: 5, note: 'Tasks to complete', icon: Clock, tile: 'bg-amber-50 text-amber-600' },
     { label: 'Completed Tasks', value: 8, note: 'Tasks completed', icon: CheckCircle, tile: 'bg-emerald-50 text-emerald-600' }
   ]
 
   const projects = [
     { name: 'UniCollab Platform', team: 'Team Alpha', progress: 75, bar: 'from-blue-500 to-blue-600', badge: 'bg-blue-50 text-blue-600', tile: 'bg-blue-50 text-blue-600' },
-    { name: 'AI Image Recognition', team: 'Team Innovators', progress: 45, bar: 'from-violet-500 to-violet-600', badge: 'bg-violet-50 text-violet-600', tile: 'bg-violet-50 text-violet-600' },
+    { name: 'AI Image Recognition', team: 'Team Innovators', progress: 45, bar: 'from-blue-500 to-blue-600', badge: 'bg-violet-50 text-blue-600', tile: 'bg-violet-50 text-blue-600' },
     { name: 'Student Portal', team: 'Team Alpha', progress: 90, bar: 'from-emerald-500 to-emerald-600', badge: 'bg-emerald-50 text-emerald-600', tile: 'bg-emerald-50 text-emerald-600' }
   ]
 

@@ -256,7 +256,7 @@ interests: [],
                   onClick={() => toggleTag('interests', item)}
                   className={`rounded-full border px-4 py-2 text-sm font-medium transition ${
                     form.interests.includes(item)
-                      ? 'border-violet-600 bg-violet-600 text-white shadow-md shadow-violet-600/25'
+                      ? 'border-blue-600 bg-blue-600 text-white shadow-md shadow-blue-600/25'
                       : 'border-slate-200 bg-white text-slate-700 hover:border-violet-400 hover:bg-violet-50 hover:text-violet-700'
                   }`}
                 >

@@ -26,7 +26,7 @@ function Home() {
 
   const features = [
     { icon: Search, title: 'Find Your People', text: 'Search students by skill, department and interests to find the right teammates.', tile: 'bg-blue-50 text-blue-600' },
-    { icon: Users, title: 'Form Teams', text: 'See matching scores and common skills, then team up with students who complement you.', tile: 'bg-violet-50 text-violet-600' },
+    { icon: Users, title: 'Form Teams', text: 'See matching scores and common skills, then team up with students who complement you.', tile: 'bg-violet-50 text-blue-600' },
     { icon: FolderKanban, title: 'Track Projects', text: 'Keep your projects, tasks and deadlines organised in one simple dashboard.', tile: 'bg-emerald-50 text-emerald-600' },
     { icon: MessageCircle, title: 'Stay Connected', text: 'Chat with your team and keep every conversation in one place.', tile: 'bg-amber-50 text-amber-600' }
   ]
